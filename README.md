@@ -1,2 +1,2 @@
-# Assignfy
+# Assignify
 Assignment Remind System
